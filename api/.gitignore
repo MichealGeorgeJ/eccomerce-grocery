@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+docker-compose.yaml
+.cache/
+bun.lock
+package-lock.json
+.env
+credentials.json
